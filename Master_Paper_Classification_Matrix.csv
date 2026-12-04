@@ -1,0 +1,101 @@
+﻿Paper ID,Industry,Component,Material detail,Steel,Stainless Steel,Aluminum Alloy,Titanium Alloy,Nickel-Based Superalloy,Other,Material unverified,Fracture Mechanics,Fatigue,SHM,PHM,Digital Twin,Artificial Intelligence
+AUTO-01,Automotive,Suspension coil spring,Spring steel,1,0,0,0,0,0,0,1,1,0,0,0,0
+AUTO-02,Automotive,Rear suspension coil spring,Spring steel,1,0,0,0,0,0,0,1,1,0,0,0,0
+AUTO-03,Automotive,Suspension helical spring,Spring steel,1,0,0,0,0,0,0,1,1,0,0,0,0
+AUTO-04,Automotive,Suspension coil spring,Spring steel,1,0,0,0,0,0,0,0,1,0,0,0,0
+AUTO-05,Automotive,Commercial vehicle leaf spring,Spring steel,1,0,0,0,0,0,0,1,1,0,0,0,0
+AUTO-06,Automotive,Steering knuckle,Forged steel; cast aluminum,1,0,1,0,0,0,0,0,1,0,0,0,0
+AUTO-07,Automotive,Lower control arm,Steel,1,0,0,0,0,0,0,1,1,0,0,0,0
+AUTO-08,Automotive,Front lower control arm,Not established in reviewed evidence,0,0,0,0,0,0,1,0,1,0,0,0,1
+AUTO-09,Automotive,Suspension coil spring,Carbon steel,1,0,0,0,0,0,0,0,1,1,0,0,0
+AUTO-10,Automotive,Torsion beam suspension,Metallic suspension; grade not established,0,0,0,0,0,0,1,0,1,1,1,0,1
+AUTO-11,Automotive,Wheel,Steel,1,0,0,0,0,0,0,0,1,1,0,1,0
+AUTO-12,Automotive,Lower control arm / chassis,S420MC,1,0,0,0,0,0,0,0,1,1,1,1,1
+AUTO-13,Automotive,EV battery frame,Aluminum frame,0,0,1,0,0,0,0,1,0,0,0,0,0
+AUTO-14,Automotive,EV battery compartment crash structure,AA2024,0,0,1,0,0,0,0,1,0,0,0,0,0
+AUTO-15,Automotive,EV battery box,Aluminum foam-filled structure,0,0,1,0,0,0,0,1,0,0,0,0,1
+AUTO-16,Automotive,Body-in-white spot welds,Bare and Zn-coated AHSS,1,0,0,0,0,0,0,1,1,0,0,0,0
+AUTO-17,Automotive,Automotive structural sheet,AHSS sheets,1,0,0,0,0,0,0,1,0,0,0,0,0
+AUTO-18,Automotive,Body spot welds,DP780; DC04,1,0,0,0,0,0,0,1,1,0,0,0,0
+AUTO-19,Automotive,Multi-material body lap joints,Dissimilar steel/aluminum sheets,1,0,1,0,0,0,0,1,1,0,0,0,0
+AUTO-20,Automotive,Unconventional vehicle / tricycle frame,EN AW6063,0,0,1,0,0,0,0,0,1,0,0,0,0
+AUTO-21,Automotive,Truck frame beams / cut holes,S500MC,1,0,0,0,0,0,0,0,1,0,0,0,0
+AUTO-22,Automotive,Body-in-white welds,Hot-stamped UHSS,1,0,0,0,0,0,0,1,0,0,0,0,0
+AUTO-23,Automotive,Body-in-white spot welds,DP600; Usibor 1500,1,0,0,0,0,0,0,1,0,0,0,0,0
+AUTO-24,Automotive,Lightweight vehicle body joints,Steel/aluminum hybrid sheets,1,0,1,0,0,0,0,1,1,0,0,0,0
+AUTO-25,Automotive,Semi-trailer rear axle,Axle steel,1,0,0,0,0,0,0,1,0,0,0,0,0
+AUTO-26,Automotive,Wheel rim,Not established in reviewed evidence,0,0,0,0,0,0,1,1,1,0,0,0,0
+AUTO-27,Automotive,Wheel rim,Steel rim,1,0,0,0,0,0,0,0,1,0,0,0,0
+AUTO-28,Automotive,Wheel rim,Light alloy including aluminum,0,0,1,0,0,0,0,0,1,1,0,0,1
+AUTO-29,Automotive,Automotive-relevant spot welds,High-strength and galvanized steel,1,0,0,0,0,0,0,0,1,0,0,0,1
+AUTO-30,Automotive,Wheel rim,Steel,1,0,0,0,0,0,0,0,0,1,1,0,0
+AERO-01,Aerospace,Riveted aircraft panel,Aluminum panel,0,0,1,0,0,0,0,0,1,1,0,0,0
+AERO-02,Aerospace,Landing gear attachment frame,Not established in reviewed evidence,0,0,0,0,0,0,1,0,1,1,1,0,0
+AERO-03,Aerospace,Aircraft alloy coupon,7075,0,0,1,0,0,0,0,0,1,1,0,0,1
+AERO-04,Aerospace,Aviation alloy coupon,7075-T6,0,0,1,0,0,0,0,0,1,1,0,0,0
+AERO-05,Aerospace,Wing skin cutout analogue,Aluminum alloy,0,0,1,0,0,0,0,0,1,1,0,0,0
+AERO-06,Aerospace,Fuselage lap joint,2024-T4,0,0,1,0,0,0,0,0,1,1,0,0,1
+AERO-07,Aerospace,Aircraft attachment lug,LY12,0,0,1,0,0,0,0,0,1,1,0,0,1
+AERO-08,Aerospace,Fastener-hole coupon,7075-T6,0,0,1,0,0,0,0,0,1,1,0,0,0
+AERO-09,Aerospace,Main landing gear,Not established in reviewed evidence,0,0,0,0,0,0,1,0,1,0,1,0,1
+AERO-10,Aerospace,Wing-body connection,Titanium alloy,0,0,0,1,0,0,0,1,1,0,0,0,0
+AERO-11,Aerospace,UAV wing-fuselage joint,Titanium,0,0,0,1,0,0,0,0,1,0,0,0,0
+AERO-12,Aerospace,Airframe wing,Not established in reviewed evidence,0,0,0,0,0,0,1,1,1,1,0,0,0
+AERO-13,Aerospace,Fuselage panel analogue,Aluminum panels,0,0,1,0,0,0,0,1,0,0,0,0,1
+AERO-14,Aerospace,Stiffened fuselage panel,Aluminium,0,0,1,0,0,0,0,1,1,0,0,0,0
+AERO-15,Aerospace,Riveted lap joints,Not established in reviewed evidence,0,0,0,0,0,0,1,1,1,0,0,0,0
+AERO-16,Aerospace,Fuselage lap joint,Not established in reviewed evidence,0,0,0,0,0,0,1,1,1,0,0,0,0
+AERO-17,Aerospace,Outer cylinder attachment lug,DTD 5104 A,0,0,1,0,0,0,0,1,0,0,0,0,0
+AERO-18,Aerospace,Nose gear support strut,Not established in reviewed evidence,0,0,0,0,0,0,1,1,0,0,0,0,0
+AERO-19,Aerospace,Main gear cylinder support,Not established in reviewed evidence,0,0,0,0,0,0,1,1,0,0,0,0,0
+AERO-20,Aerospace,HPT blade,René 142,0,0,0,0,1,0,0,1,1,0,0,0,0
+AERO-21,Aerospace,Power turbine blades,Inconel 713LC,0,0,0,0,1,0,0,1,1,0,0,0,0
+AERO-22,Aerospace,Fuselage lap joint,Not established in reviewed evidence,0,0,0,0,0,0,1,1,1,0,0,0,0
+AERO-23,Aerospace,Riveted lap joint,Not established in reviewed evidence,0,0,0,0,0,0,1,0,1,0,0,0,0
+AERO-24,Aerospace,Fuselage lap joints,Not established in reviewed evidence,0,0,0,0,0,0,1,0,1,0,0,0,0
+AERO-25,Aerospace,Aircraft lap joints,2024-T3,0,0,1,0,0,0,0,0,1,0,0,0,0
+AERO-26,Aerospace,Aircraft wing,Aluminum,0,0,1,0,0,0,0,0,0,1,0,0,0
+AERO-27,Aerospace,Metallic aerospace structure,Not established in reviewed evidence,0,0,0,0,0,0,1,1,1,1,1,1,0
+AERO-28,Aerospace,Integral wing spar,7050-T7451,0,0,1,0,0,0,0,1,1,0,0,0,0
+AERO-29,Aerospace,Aerospace test specimen,Not established in reviewed evidence,0,0,0,0,0,0,1,1,1,1,1,0,0
+AERO-30,Aerospace,Nose landing gear,Not established in reviewed evidence,0,0,0,0,0,0,1,1,1,0,0,0,0
+POWER-01,Power Generation,Steam turbine blade,410 martensitic stainless steel,0,1,0,0,0,0,0,1,0,0,0,0,0
+POWER-02,Power Generation,Steam turbine blade roots,Not established in reviewed evidence,0,0,0,0,0,0,1,1,0,0,0,0,0
+POWER-03,Power Generation,Low-pressure steam turbine blade,AISI 410,0,1,0,0,0,0,0,1,1,0,0,0,0
+POWER-04,Power Generation,Superheater tubes,T91,1,0,0,0,0,0,0,0,1,0,1,0,1
+POWER-05,Power Generation,Main steam pipe elbow,12Cr1MoV,1,0,0,0,0,0,0,1,0,0,0,0,0
+POWER-06,Power Generation,PWR primary-water structural materials,304SS; 316SS,0,1,0,0,0,0,0,1,0,0,0,0,1
+POWER-07,Power Generation,Steam superheater SH3,Not established in reviewed evidence,0,0,0,0,0,0,1,1,0,0,0,0,0
+POWER-08,Power Generation,5 MW wind turbine tower,Not established in reviewed evidence,0,0,0,0,0,0,1,0,1,1,0,0,0
+POWER-09,Power Generation,Steam generator blowdown piping,Not established in reviewed evidence,0,0,0,0,0,0,1,0,0,1,0,0,0
+POWER-10,Power Generation,Steam generator material,Carbon steel,1,0,0,0,0,0,0,1,0,0,0,0,0
+POWER-11,Power Generation,Superheater tube,12H1MF,1,0,0,0,0,0,0,1,0,0,0,0,0
+POWER-12,Power Generation,Boiler superheater,13CrMo4-5,1,0,0,0,0,0,0,1,0,1,0,0,0
+POWER-13,Power Generation,Boiler tubes,Not established in reviewed evidence,0,0,0,0,0,0,1,1,0,0,0,0,0
+POWER-14,Power Generation,Superheater outlet header,High-temperature steel,1,0,0,0,0,0,0,1,0,0,0,0,0
+POWER-15,Power Generation,Wind turbine tower,Steel-concrete composite,1,0,0,0,0,1,0,0,1,0,0,0,0
+POWER-16,Power Generation,Offshore wind tower root,Not established in reviewed evidence,0,0,0,0,0,0,1,0,1,0,0,0,0
+POWER-17,Power Generation,4.55 MW wind turbine tower,Steel-prestressed concrete hybrid,1,0,0,0,0,1,0,0,1,0,0,0,1
+POWER-18,Power Generation,Offshore wind tower welds,Q420,1,0,0,0,0,0,0,1,1,0,0,0,0
+POWER-19,Power Generation,Industrial gas boiler,SA178A,1,0,0,0,0,0,0,1,1,0,0,0,0
+POWER-20,Power Generation,Superheater tube,ASTM A213-T12,1,0,0,0,0,0,0,1,0,0,0,0,0
+POWER-21,Power Generation,Waste-to-energy superheater,P265GH,1,0,0,0,0,0,0,1,1,0,0,0,0
+POWER-22,Power Generation,Low-pressure rotor blade,Martensitic stainless steel shroud-lacing wire,0,1,0,0,0,0,0,1,1,0,0,0,0
+POWER-23,Power Generation,Low-pressure steam turbine blade,Not established in reviewed evidence,0,0,0,0,0,0,1,0,1,1,0,0,0
+POWER-24,Power Generation,84 MW steam turbine rotor,Not established in reviewed evidence,0,0,0,0,0,0,1,1,0,0,0,0,0
+POWER-25,Power Generation,Low-pressure turbine blades,Not established in reviewed evidence,0,0,0,0,0,0,1,1,0,0,0,0,0
+POWER-26,Power Generation,150 MW gas turbine blade,Nickel-based blade; steel rotor disk,1,0,0,0,1,0,0,1,1,0,0,0,0
+POWER-27,Power Generation,Nuclear plant pipe analogue,316L(N),0,1,0,0,0,0,0,1,1,0,0,0,0
+POWER-28,Power Generation,40 MW gas turbine blade,Udimet 500,0,0,0,0,1,0,0,1,0,0,0,0,0
+POWER-29,Power Generation,Economizer tubes,Not established in reviewed evidence,0,0,0,0,0,0,1,1,0,0,0,0,0
+POWER-30,Power Generation,Superheater tube,Not established in reviewed evidence,0,0,0,0,0,0,1,1,0,0,0,0,0
+REV-01,Cross-Industry Review,Cross-sector structures,Not established in reviewed evidence,0,0,0,0,0,0,1,0,0,1,0,0,0
+REV-02,Cross-Industry Review,Metallic alloys and welded assemblies,Not established in reviewed evidence,0,0,0,0,0,0,1,0,1,1,1,1,1
+REV-03,Cross-Industry Review,Structural systems; primarily civil,Not established in reviewed evidence,0,0,0,0,0,0,1,0,0,1,0,0,1
+REV-04,Cross-Industry Review,Engineering assets,Not established in reviewed evidence,0,0,0,0,0,0,1,0,0,0,1,0,1
+REV-05,Cross-Industry Review,Industrial machines,Not established in reviewed evidence,0,0,0,0,0,0,1,0,0,0,1,0,1
+REV-06,Cross-Industry Review,Engineering systems,Not established in reviewed evidence,0,0,0,0,0,0,1,0,0,0,1,1,1
+REV-07,Cross-Industry Review,Aero and power turbine blades,Not established in reviewed evidence,0,0,0,0,0,0,1,1,1,1,0,0,0
+REV-08,Cross-Industry Review,Turbomachinery blades,Not established in reviewed evidence,0,0,0,0,0,0,1,1,1,1,0,0,0
+REV-09,Cross-Industry Review,Metallic structures,Not established in reviewed evidence,0,0,0,0,0,0,1,1,1,0,0,0,0
+REV-10,Cross-Industry Review,Rotating machinery across industries,Not established in reviewed evidence,0,0,0,0,0,0,1,0,0,1,1,1,1
